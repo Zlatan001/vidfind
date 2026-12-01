@@ -1,0 +1,8 @@
+project_id = "zanopqhdilqfeenqotsz"
+
+# The built-in check only understands legacy keys. Both functions verify the user themselves.
+[functions.identify]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false

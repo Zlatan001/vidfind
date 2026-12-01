@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VIDFIND</string>
+    <string name="title_activity_main">VIDFIND</string>
+    <string name="package_name">com.vidfind.app</string>
+    <string name="custom_url_scheme">com.vidfind.app</string>
+</resources>
